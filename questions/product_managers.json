@@ -1,0 +1,12 @@
+{
+  "questions": [
+    "What is your understanding of the DPDP Act and how it impacts your product decisions?",
+    "How do you currently balance user engagement metrics with data privacy requirements?",
+    "What data collection practices does your company currently employ, and how do you justify them?",
+    "Have you had to make any product changes due to data protection regulations? Can you describe them?",
+    "How do you think about consent flows in your product? Do you believe users truly understand what they're consenting to?",
+    "What are the biggest challenges your company faces in achieving DPDP compliance?",
+    "How do you handle children's data differently from adult user data, if at all?",
+    "If you could change one thing about the DPDP Act to make it easier for EdTech companies to comply, what would it be?"
+  ]
+}

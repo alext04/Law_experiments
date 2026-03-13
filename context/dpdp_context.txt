@@ -1,0 +1,49 @@
+DIGITAL PERSONAL DATA PROTECTION (DPDP) ACT - CONTEXT FOR EDTECH STAKEHOLDERS
+================================================================================
+
+OVERVIEW
+--------
+The DPDP Act governs how digital personal data must be handled in India. It applies to all EdTech platforms collecting student data digitally. The law comes into full effect in 2027.
+
+KEY ROLES
+---------
+- Data Principal: The individual whose data is being processed (student, or parent/guardian if under 18)
+- Data Fiduciary: The entity (EdTech platform) that decides why and how to process data
+- Data Processor: Entity processing data on behalf of the fiduciary (e.g., cloud providers)
+- Significant Data Fiduciary (SDF): Entities with stricter obligations due to volume of sensitive data
+- Consent Manager: Platform allowing users to give, manage, and withdraw consent
+
+CORE PRINCIPLES
+---------------
+1. Lawful Processing: Data can only be processed for legitimate purposes
+2. Consent: Must be free, specific, informed, unconditional, and unambiguous
+3. Withdrawal: Users have the right to withdraw consent at any time
+4. Security Safeguards: Personal data must be protected by reasonable security measures
+5. Breach Notification: Companies must inform the Board and affected users of any data breach
+
+CHILDREN'S DATA (CRITICAL FOR EDTECH)
+-------------------------------------
+- Individuals under 18 are classified as "children"
+- Requires verifiable parental consent before processing
+- Prohibits tracking or behavioral monitoring of children for targeted advertising
+- Carries the highest penalties for violations
+
+USER RIGHTS
+-----------
+- Right to access: Users can obtain a summary of their personal data being processed
+- Right to withdraw: Users can opt out of data processing at any time
+- Right to correction: Users can request correction or erasure of their data
+
+PENALTIES
+---------
+- Failure to take security safeguards: Up to ₹250 Crore
+- Breach of obligations for children (tracking/profiling): Up to ₹200 Crore
+- Failure to notify of data breach: Up to ₹200 Crore
+- Breach of duties by Data Principal (false information): Up to ₹10,000
+
+COMMON COMPLIANCE CHALLENGES
+----------------------------
+- "Checkbox consent" - weak consent mechanisms that don't meet legal standards
+- "Anonymization myth" - claiming data is anonymized when re-identification is possible
+- Balancing product engagement (which often requires tracking) with legal compliance
+- Understanding what constitutes "reasonable security safeguards"
